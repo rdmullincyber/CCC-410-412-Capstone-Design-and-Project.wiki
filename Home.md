@@ -3,4 +3,4 @@
 
 # [Project Ideas](potential.md)
 
-# [Topic Decomposition]
+# [Topic Decomposition](Decomp.md)
