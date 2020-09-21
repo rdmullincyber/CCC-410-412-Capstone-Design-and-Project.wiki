@@ -12,4 +12,4 @@ In Trello, we are organizing all of our potential future Security Vulnerabilitie
 
 Our sprints will be conducted in 2 week intervals, and upon the end of each sprint, we will need to had in two separate lab documentation one for Linux and one for Windows, as well as the Vulnerable Linux VM for the students to use and scripts for the Windows box to make itself vulnerable, due to us not legally being able to share Windows VM’s.
 
-# [Return Home](index.md)
+
