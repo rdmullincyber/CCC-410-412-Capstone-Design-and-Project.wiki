@@ -1,4 +1,4 @@
-**# Project 2 / Sprint 3-4**
+**#Project 2 / Sprint 3-4**
 
 ## **CyberPatriot Vulnerable VM Labs:**
 
