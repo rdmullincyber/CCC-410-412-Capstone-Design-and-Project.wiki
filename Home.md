@@ -10,3 +10,5 @@
 # [Project 1/Sprint 1-2 Objectives](Obj1.md)
 
 # [[ Project 2/Sprint 3-4 Objectives ]]
+
+# [[ Concerns and Implications ]]
