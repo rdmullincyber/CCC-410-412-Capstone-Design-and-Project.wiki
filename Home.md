@@ -12,3 +12,5 @@
 # [[ Project 2 Sprint 3 and 4 Objectives ]]
 
 # [[ Concerns and Implications ]]
+
+# [[ Abstract, Problem and Purpose ]]
