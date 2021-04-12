@@ -4,4 +4,5 @@
 # [[Week 5 Reflections]]
 # [[Week 6 Reflections]]
 # [[Week 7 Reflections]]
+# [[Week 8 Reflections]]
 # [[Week 9 through 11 Reflections]]
